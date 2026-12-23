@@ -495,3 +495,12 @@ def set_webhook():
 @app.route('/api/health')
 def health():
     return jsonify(ok=True)
+@app.route('/<path:path>', methods=['GET', 'POST'])
+def catch_all(path):
+    if 'set-webhook' in path:
+        return set_webhook()
+    if 'webhook' in path:
+        return webhook()
+    if 'health' in path:
+        return health()
+    return index()
