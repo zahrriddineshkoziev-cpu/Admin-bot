@@ -466,7 +466,7 @@ p{color:var(--arctic-5);line-height:1.65;margin-bottom:26px}
 <div class="service"><b>📄 Hujjatli ishlar</b><small>Referat, kurs ishi, diplom, taqdimot</small></div>
 <div class="service"><b>💻 Sayt va Bot</b><small>Bot — 100 000 so'm<br>Sayt — 200 000 so'm</small></div>
 </div>
-<a id="contactBtn" href="https://t.me/ZIYOVUDDINADMIN_bot?start=site" class="btn">🤖 Botga o'tish</a>
+<a id="contactBtn" href="https://t.me/botbekziyovuddin_bot?start=site" class="btn">🤖 Botga o'tish</a>
 <div class="footer">Tez va sifatli xizmat kafolatlanadi</div>
 </main>
 <script>
