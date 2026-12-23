@@ -1,4 +1,3 @@
-aiogram==3.13.1
-python-dotenv==1.0.1
-Flask
-aiohttp
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index.py" }]
+}
